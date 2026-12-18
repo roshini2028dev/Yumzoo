@@ -16,7 +16,7 @@ app.use("/product", productRoutes);
 app.use("/uploads", express.static("uploads"));
 
 
-const PORT = 4000;
+const PORT = process.env.PORT || 4000;
 
 const dns = require("dns");
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
@@ -32,6 +32,6 @@ app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
 
-app.use("/home", (req, res) => {
+app.use("/", (req, res) => {
   res.send("<h1>Welcome to Yumzoo</h1>");
 });
