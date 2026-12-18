@@ -1,4 +1,4 @@
-const  vendorController = require('../controllers/vendorController');
+const  vendorController = require('../controllers/VendorController');
 
 const express = require('express');
 
